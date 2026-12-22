@@ -19,7 +19,7 @@ Single-context repo. Expected layout once these files are created (ADR names are
 ├── docs/adr/
 │   ├── 0001-<decision>.md
 │   └── 0002-<decision>.md
-└── site/ (index.html, index-es.html, style.css)
+└── public/ (index.html, index-es.html, style.css)
 ```
 
 ## Use the glossary's vocabulary

@@ -1,13 +1,13 @@
 # CLAUDE.md
 
-Static website for Outage Labs Inc., a 501(c)(3) non-profit for civic technology. It presents two mobile apps, Apagón and Bokete. Plain HTML and CSS, with no build step. Only `site/` is published; keep everything else out of it.
+Static website for Outage Labs Inc., a 501(c)(3) non-profit for civic technology. It presents two mobile apps, Apagón and Bokete. Plain HTML and CSS, with no build step. Only `public/` is published; keep everything else out of it.
 
 Domain, DNS, HTTPS or deploy work: read `docs/hosting.md` first, then verify with `scripts/smoke.sh`.
 
 ## Editing pages
 
-- `site/index.html` (English) and `site/index-es.html` (Spanish) are parallel. Make every change in both, including meta descriptions, then run `scripts/check_pages.py`.
-- Keep the look: black and white, monospace, ASCII terminal. Reuse the borders and hard shadows in `site/style.css`.
+- `public/index.html` (English) and `public/index-es.html` (Spanish) are parallel. Make every change in both, including meta descriptions, then run `scripts/check_pages.py`.
+- Keep the look: black and white, monospace, ASCII terminal. Reuse the borders and hard shadows in `public/style.css`.
 - Section headers and the footer are drawn with box characters (`┌─┐`). Keep the edges aligned after changing their text.
 
 ## Agent skills

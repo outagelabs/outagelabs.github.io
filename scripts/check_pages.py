@@ -4,7 +4,7 @@ import sys
 from html.parser import HTMLParser
 from pathlib import Path
 
-SITE_DIR = Path(__file__).resolve().parent.parent / "site"
+PUBLIC_DIR = Path(__file__).resolve().parent.parent / "public"
 SITE = "https://www.outagelabs.org/"
 PAGES = {"index.html": SITE, "index-es.html": SITE + "index-es.html"}
 
@@ -13,7 +13,7 @@ class Page(HTMLParser):
     def __init__(self, name):
         super().__init__()
         self.tags, self.refs, self.meta = [], [], {}
-        self.feed((SITE_DIR / name).read_text(encoding="utf-8"))
+        self.feed((PUBLIC_DIR / name).read_text(encoding="utf-8"))
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -32,7 +32,7 @@ for name, url in PAGES.items():
             errors.append(f"{name}: {prop} is {pages[name].meta.get(prop)!r}, want {url!r}")
     for ref in pages[name].refs:
         local = ref.split("#")[0].split("?")[0]
-        if local and ":" not in local and not (SITE_DIR / local).exists():
+        if local and ":" not in local and not (PUBLIC_DIR / local).exists():
             errors.append(f"{name}: missing file {ref!r}")
 
 en, es = (pages[n].tags for n in PAGES)

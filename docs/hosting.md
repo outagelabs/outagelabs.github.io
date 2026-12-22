@@ -1,8 +1,8 @@
 # Hosting
 
-GitHub Pages serves `https://www.outagelabs.org` from `site/`. Every push to `main` runs `.github/workflows/deploy.yml`, which publishes that folder and then runs the smoke test. The Pages source must stay set to GitHub Actions.
+GitHub Pages serves `https://www.outagelabs.org` from `public/`. Every push to `main` runs `.github/workflows/deploy.yml`, which publishes that folder and then runs the smoke test. The Pages source must stay set to GitHub Actions.
 
-**Everything in `site/` is public on the website.** The rest of the repo is not on the website, but the repo itself is public on GitHub.
+**Everything in `public/` is public on the website.** The rest of the repo is not on the website, but the repo itself is public on GitHub.
 
 ## Domain and DNS
 

@@ -25,7 +25,7 @@ check https://outagelabs.github.io/ 301 "$www/"
 # Bokete is a separate repo served under this domain.
 check "$www/bokete.github.io/" 200
 check "$www/bokete.github.io/privacy.html" 200
-# Only site/ is published, not the rest of the repo.
+# Only public/ is published, not the rest of the repo.
 for path in CLAUDE.md README.md docs/hosting.md scripts/smoke.sh; do
   check "$www/$path" 404
 done
