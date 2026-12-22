@@ -2,7 +2,7 @@ name: Smoke test live site
 
 # Daily because DNS and certificates can break without a commit.
 on:
-  page_build: # after each GitHub Pages deploy
+  workflow_call: # from deploy.yml, after each deploy
   schedule:
     - cron: "17 13 * * *"
   workflow_dispatch:

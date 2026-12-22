@@ -25,6 +25,10 @@ check https://outagelabs.github.io/ 301 "$www/"
 # Bokete is a separate repo served under this domain.
 check "$www/bokete.github.io/" 200
 check "$www/bokete.github.io/privacy.html" 200
+# Only site/ is published, not the rest of the repo.
+for path in CLAUDE.md README.md docs/hosting.md scripts/smoke.sh; do
+  check "$www/$path" 404
+done
 
 if openssl s_client -connect www.outagelabs.org:443 -servername www.outagelabs.org </dev/null 2>/dev/null |
   openssl x509 -noout -checkend $((14 * 86400)) >/dev/null 2>&1; then
