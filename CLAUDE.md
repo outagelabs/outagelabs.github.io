@@ -52,3 +52,17 @@ logo.jpg         # Company logo (200x200px with 20px border radius)
 
 ## No Build System
 Static HTML/CSS site with no build process, dependencies, or testing framework. Deploy directly to GitHub Pages.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs live as GitHub issues in `outagelabs/outagelabs.github.io`, managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
